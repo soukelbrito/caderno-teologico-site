@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caderno Teológico — estudos, sermões e pesquisas num só lugar</title>
+<meta name="description" content="O caderno de estudo de quem prega, ensina e estuda a Bíblia. Estudos, sermões, anotações, pesquisas e biblioteca teológica num app Android que funciona sem internet. Compra única de R$ 49,90.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Caderno Teológico — estudos, sermões e pesquisas num só lugar">
+<meta property="og:description" content="App Android para estudos bíblicos, sermões e pesquisa. Funciona sem internet, sem IA e sem anúncios. Compra única de R$ 49,90.">
+<meta property="og:image" content="https://soukelbrito.github.io/caderno-teologico-site/midia/capa.png">
+<meta name="theme-color" content="#191C21">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="fontes/Literata_600SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/Inter_400Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></symbol>
+    <symbol id="i-offline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 5.2-2.8M19 12.9a10 10 0 0 0-2.1-1.5M2 8.8a15 15 0 0 1 4.2-2.7M10.7 5.1A15 15 0 0 1 22 8.8M12 20h.01"/></symbol>
+    <symbol id="i-pena" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 3.8a5 5 0 0 0-7.1 0L5 12v7h7l8.2-8.1a5 5 0 0 0 0-7.1ZM16 8 2 22M17.5 15H9"/></symbol>
+    <symbol id="i-proibido" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+    <symbol id="i-etiqueta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2H2v10l9.3 9.3a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4Z"/><circle cx="7" cy="7" r="1.5"/></symbol>
+    <symbol id="i-cadeado" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4M12 15v3"/></symbol>
+    <symbol id="i-nuvem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-olho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-historico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></symbol>
+    <symbol id="i-exportar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-importar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-pdf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-clipe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.4 11-9.2 9.2a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.8-2.8l8.5-8.5"/></symbol>
+    <symbol id="i-backup" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
+    <symbol id="i-ajustes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5Z"/></symbol>
+    <symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+    <symbol id="i-brilho" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 6.4 5.2 10.8 12 12-6.8 1.2-11 5.6-12 12-1-6.4-5.2-10.8-12-12C6.8 10.8 11 6.4 12 0Z"/></symbol>
+  </defs>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="envelope">
+    <a class="logo" href="#conteudo"><img src="icone.png" alt="">Caderno Teológico</a>
+    <nav class="menu" aria-label="Seções da página">
+      <a href="#funcoes">Funções</a>
+      <a href="#para-quem">Para quem é</a>
+      <a href="#como-comprar">Como comprar</a>
+      <a href="#perguntas">Perguntas</a>
+      <a class="botao claro" href="#preco">Quero o meu</a>
+    </nav>
+    <a class="botao escuro curto" href="#preco">Quero o meu</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ABERTURA -->
+<section class="abertura" aria-labelledby="t-abertura">
+  <div class="envelope">
+    <div class="texto">
+      <h1 id="t-abertura">Seus estudos, sermões e pesquisas <mark>num só lugar.</mark></h1>
+      <p>O Caderno Teológico é o caderno de estudo de quem prega, ensina e estuda a Bíblia. Funciona sem internet, sem inteligência artificial e sem anúncios. E tudo o que você escreve fica no seu celular.</p>
+      <div class="acoes">
+        <a class="botao escuro" href="#preco">Quero o meu Caderno</a>
+        <a class="botao claro" href="#video">Ver em 1 minuto</a>
+      </div>
+      <p class="nota"><strong>Compra única de R$ 49,90</strong> · sem mensalidade · para celular Android</p>
+    </div>
+
+    <div class="palco" aria-hidden="true">
+      <svg class="estrela a"><use href="#i-brilho"/></svg>
+      <svg class="estrela b"><use href="#i-brilho"/></svg>
+      <div class="celular">
+        <div class="tela">
+          <div class="barra-status"><span>9:41</span><span>▮▮▮ ▭</span></div>
+          <div class="barra-app"><span>‹</span><b>Sermões</b><span class="salvo">Salvo · 412 palavras</span></div>
+          <div class="doc">
+            <span class="tipo">Sermão</span>
+            <h4>A graça que transforma</h4>
+            <div class="ref"><span>Ef 2.8-10</span><span>Tt 2.11</span></div>
+            <h5>Introdução</h5>
+            <p>Ninguém chega a Deus pelo próprio esforço. A <span class="mt">graça vem primeiro</span>, e é ela que muda a vida por dentro.</p>
+            <h5>1. Salvos pela graça</h5>
+            <p>Paulo lembra aos efésios de onde vieram (<span class="rf">Ef 2.1-3</span>) e para onde a graça os levou.</p>
+            <h5>2. Criados para boas obras</h5>
+            <ol><li>A obra é dele, não nossa</li><li>As boas obras são fruto, não raiz</li></ol>
+          </div>
+          <div class="ferramentas"><span>B</span><i>I</i><u>U</u><span>H</span><span>≡</span><span class="cor"></span><span>⋯</span></div>
+        </div>
+      </div>
+      <span class="bolha a">Salva sozinho</span>
+      <span class="bolha b">Funciona sem internet</span>
+    </div>
+  </div>
+</section>
+
+<!-- SELOS -->
+<div class="selos" role="region" aria-label="O essencial">
+  <ul class="envelope">
+    <li><svg aria-hidden="true"><use href="#i-offline"/></svg>Funciona sem internet</li>
+    <li><svg aria-hidden="true"><use href="#i-pena"/></svg>Sem inteligência artificial</li>
+    <li><svg aria-hidden="true"><use href="#i-proibido"/></svg>Sem anúncios</li>
+    <li><svg aria-hidden="true"><use href="#i-etiqueta"/></svg>Sem mensalidade</li>
+    <li><svg aria-hidden="true"><use href="#i-cadeado"/></svg>PIN e digital</li>
+    <li><svg aria-hidden="true"><use href="#i-nuvem"/></svg>Backup no seu Google Drive</li>
+  </ul>
+</div>
+
+<!-- FUNÇÕES -->
+<section class="secao" id="funcoes" aria-labelledby="t-funcoes">
+  <div class="envelope">
+    <div class="cabeca">
+      <h2 id="t-funcoes"><mark>Funções</mark></h2>
+      <p>Tudo o que um estudo sério pede, num caderno só. Do primeiro rascunho no ônibus ao sermão pronto para o púlpito.</p>
+    </div>
+
+    <div class="funcoes">
+      <article class="funcao">
+        <div>
+          <h3><mark>Estudos</mark><br><mark>e sermões</mark></h3>
+          <p>Editor completo, com modelos prontos (indutivo, por personagem, por livro, histórico) ou página em branco. Salva sozinho enquanto você escreve e guarda o histórico de versões.</p>
+          <a class="saiba" href="#por-dentro"><span class="seta"><svg aria-hidden="true"><use href="#i-seta"/></svg></span>Saiba mais</a>
+        </div>
+        <div class="ilustra" aria-hidden="true">
+          <svg viewBox="0 0 170 150" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="22" y="10" width="104" height="132" rx="10" fill="#fff"/>
+            <path d="M40 34h50M40 52h68M40 66h60M40 80h68M40 94h44M40 108h62"/>
+            <rect x="38" y="62" width="64" height="9" rx="3" fill="#F2D46B" stroke="none" opacity=".9"/>
+            <path d="M40 66h60"/>
+            <path d="m156 34-38 66-14 8 2-16 38-66z" fill="#F2D46B"/>
+            <path d="m140 36 12 7"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="funcao marca">
+        <div>
+          <h3><mark>Anotações</mark><br><mark>rápidas</mark></h3>
+          <p>Teve uma ideia no culto, no carro ou no meio da leitura? Escreva, grave um áudio ou tire uma foto. Depois, transforme a anotação em estudo ou sermão com um toque.</p>
+          <a class="saiba" href="#por-dentro"><span class="seta"><svg aria-hidden="true"><use href="#i-seta"/></svg></span>Saiba mais</a>
+        </div>
+        <div class="ilustra" aria-hidden="true">
+          <svg viewBox="0 0 170 150" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="12" y="20" width="84" height="104" rx="10" fill="#fff" transform="rotate(-6 54 72)"/>
+            <path d="M28 46h48M30 62h40M32 78h44" transform="rotate(-6 54 72)"/>
+            <circle cx="126" cy="42" r="26" fill="#fff"/>
+            <rect x="119" y="28" width="14" height="22" rx="7" fill="#191C21"/>
+            <path d="M114 44a12 12 0 0 0 24 0M126 56v5"/>
+            <rect x="92" y="88" width="66" height="48" rx="9" fill="#fff"/>
+            <path d="m108 88 5-9h24l5 9"/>
+            <circle cx="125" cy="112" r="12"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="funcao escuro">
+        <div>
+          <h3><mark>Caderno</mark><br><mark>de pesquisa</mark></h3>
+          <p>Para os temas que pedem tempo: a pergunta, as fontes, os argumentos de cada lado e a sua conclusão, tudo organizado no mesmo lugar.</p>
+          <a class="saiba" href="#por-dentro"><span class="seta"><svg aria-hidden="true"><use href="#i-seta"/></svg></span>Saiba mais</a>
+        </div>
+        <div class="ilustra" aria-hidden="true">
+          <svg viewBox="0 0 170 150" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="14" y="14" width="96" height="118" rx="10"/>
+            <path d="M30 40h40M30 58h62M30 76h54M30 94h62M30 112h36"/>
+            <circle cx="114" cy="84" r="30" fill="#F2D46B" stroke="#F2D46B"/>
+            <circle cx="114" cy="84" r="30"/>
+            <path d="m136 106 22 22" stroke-width="7"/>
+            <path d="M106 76a8 8 0 1 1 10 8v6M116 98h.01" stroke="#191C21" stroke-width="3.5"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="funcao">
+        <div>
+          <h3><mark>Biblioteca</mark><br><mark>teológica</mark></h3>
+          <p>Autores, tradições, obras, fichamentos e citações com obra e página. Tudo ligado aos seus estudos, para achar aquela frase de Agostinho na hora certa.</p>
+          <a class="saiba" href="#por-dentro"><span class="seta"><svg aria-hidden="true"><use href="#i-seta"/></svg></span>Saiba mais</a>
+        </div>
+        <div class="ilustra" aria-hidden="true">
+          <svg viewBox="0 0 170 150" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 134h154"/>
+            <rect x="18" y="34" width="24" height="100" rx="3" fill="#fff"/>
+            <rect x="42" y="20" width="28" height="114" rx="3" fill="#F2D46B"/>
+            <rect x="70" y="44" width="22" height="90" rx="3" fill="#fff"/>
+            <path d="M24 52h12M48 40h16M48 112h16M76 62h10"/>
+            <rect x="104" y="38" width="26" height="100" rx="3" fill="#fff" transform="rotate(14 117 88)"/>
+            <path d="M118 46l-6 22" />
+          </svg>
+        </div>
+      </article>
+
+      <article class="funcao marca">
+        <div>
+          <h3><mark>Ferramentas</mark><br><mark>bíblicas</mark></h3>
+          <p>As referências que você cita são achadas sozinhas, livro por livro. Veja onde já usou uma passagem, estude palavras no original (hebraico, aramaico, grego), monte fichas e linhas do tempo.</p>
+          <a class="saiba" href="#por-dentro"><span class="seta"><svg aria-hidden="true"><use href="#i-seta"/></svg></span>Saiba mais</a>
+        </div>
+        <div class="ilustra" aria-hidden="true">
+          <svg viewBox="0 0 170 150" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="10" y="14" width="98" height="42" rx="12" fill="#fff"/>
+            <text x="59" y="42" text-anchor="middle" font-family="Literata, serif" font-weight="700" font-size="20" fill="#191C21" stroke="none">Rm 8:28</text>
+            <path d="M14 106h146"/>
+            <circle cx="32" cy="106" r="9" fill="#fff"/><circle cx="84" cy="106" r="9" fill="#191C21"/><circle cx="138" cy="106" r="9" fill="#fff"/>
+            <path d="M32 92V74M84 92V80M138 92V70"/>
+            <text x="138" y="62" text-anchor="middle" font-family="Literata, serif" font-size="18" fill="#191C21" stroke="none">χάρις</text>
+            <path d="M26 128h12M76 128h16M130 128h16"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="funcao escuro">
+        <div>
+          <h3><mark>Busca e</mark><br><mark>organização</mark></h3>
+          <p>Uma busca só olha tudo: textos, biblioteca e ferramentas. Não liga para acentos ("graca" acha "graça") e tem filtros. E ainda: pastas, categorias, etiquetas e favoritos.</p>
+          <a class="saiba" href="#por-dentro"><span class="seta"><svg aria-hidden="true"><use href="#i-seta"/></svg></span>Saiba mais</a>
+        </div>
+        <div class="ilustra" aria-hidden="true">
+          <svg viewBox="0 0 170 150" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 46a8 8 0 0 1 8-8h32l10 12h56a8 8 0 0 1 8 8v62a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8Z"/>
+            <path d="M10 66h114"/>
+            <rect x="74" y="12" width="88" height="34" rx="17" fill="#F2D46B" stroke="#F2D46B"/>
+            <circle cx="94" cy="29" r="7" stroke="#191C21"/><path d="m99 34 5 5" stroke="#191C21"/>
+            <path d="M112 29h36" stroke="#191C21"/>
+            <path d="M30 88h50M30 104h34"/>
+            <path d="m112 82 7 12 13 2-9 9 2 13-13-6-12 6 2-13-9-9 13-2z" fill="#F2D46B" stroke="#F2D46B"/>
+          </svg>
+        </div>
+      </article>
+    </div>
+
+    <!-- CHAMADA -->
+    <div class="chamada">
+      <div>
+        <h3>Chega de estudo espalhado</h3>
+        <p>Esboço no caderno de papel, sermão no bloco de notas, citação num print, áudio perdido no WhatsApp… O Caderno junta tudo e acha qualquer coisa numa busca só.</p>
+        <a class="botao escuro" href="#preco">Quero organizar meus estudos</a>
+      </div>
+      <svg class="papeis" viewBox="0 0 320 220" fill="none" stroke="#191C21" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <g transform="rotate(-12 70 90)"><rect x="20" y="40" width="96" height="120" rx="6" fill="#fff"/><path d="M36 66h60M36 82h50M36 98h62M36 114h40"/></g>
+        <g transform="rotate(10 120 120)"><rect x="70" y="70" width="90" height="110" rx="6" fill="#FBF0C4"/><path d="M86 96h54M86 112h40M86 128h52"/></g>
+        <path d="M178 120h40m-14-14 14 14-14 14" stroke-width="3"/>
+        <rect x="236" y="48" width="70" height="136" rx="16" fill="#191C21"/>
+        <rect x="243" y="56" width="56" height="120" rx="10" fill="#fff" stroke="none"/>
+        <path d="M252 76h36M252 90h28M252 104h36M252 118h22" />
+        <rect x="250" y="130" width="40" height="8" rx="3" fill="#F2D46B" stroke="none"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="secao" id="para-quem" aria-labelledby="t-quem">
+  <div class="envelope">
+    <div class="cabeca">
+      <h2 id="t-quem"><mark>Para quem é</mark></h2>
+      <p>Feito para quem leva o estudo da Palavra a sério, seja no púlpito, na sala de aula ou na mesa de casa.</p>
+    </div>
+    <div class="quem">
+      <article>
+        <h3>Pastores e pregadores</h3>
+        <p>Prepare o sermão a partir de um modelo, marque as referências e destaque o que importa. Na hora de pregar, o modo de leitura esconde a barra de edição e deixa só o texto.</p>
+        <a href="#preco">Quero para mim <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+      </article>
+      <article>
+        <h3>Estudantes de teologia</h3>
+        <p>Fichamentos, citações com obra e página, pesquisas com fontes e argumentos. Tudo ligado aos autores e às tradições, pronto para o trabalho do semestre.</p>
+        <a href="#preco">Quero para mim <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+      </article>
+      <article>
+        <h3>Professores e líderes de estudo</h3>
+        <p>Monte o estudo da semana com modelos, guarde o material da classe e exporte em PDF ou Word para mandar à turma pelo WhatsApp.</p>
+        <a href="#preco">Quero para mim <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VÍDEO -->
+<section class="secao" id="video" aria-labelledby="t-video">
+  <div class="envelope">
+    <div class="cabeca">
+      <h2 id="t-video"><mark>Veja em 1 minuto</mark></h2>
+      <p>Um passeio rápido pelo Caderno: do papel espalhado ao estudo organizado.</p>
+    </div>
+    <div class="video">
+      <div class="moldura">
+        <video controls preload="none" playsinline poster="midia/capa.png" aria-label="Vídeo de apresentação do Caderno Teológico, com narração e legendas">
+          <source src="midia/comercial.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div>
+        <h3>Escreva, organize e encontre. <mark>Sem depender de internet.</mark></h3>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Estudos, sermões e anotações no mesmo lugar</li>
+          <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Sua biblioteca de autores e citações na mão</li>
+          <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Qualquer coisa encontrada numa busca só</li>
+          <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Protegido com PIN e com backup automático</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO COMPRAR -->
+<section class="secao" id="como-comprar" aria-labelledby="t-como">
+  <div class="envelope">
+    <div class="cabeca">
+      <h2 id="t-como"><mark>Como comprar</mark></h2>
+      <p>Simples e direto, sem cadastro em site, sem cartão de crédito. Em poucos minutos o Caderno está no seu celular.</p>
+    </div>
+    <div class="passos">
+      <details class="passo" name="passos" open>
+        <summary><span class="num">01</span><h3>Fale comigo no WhatsApp</h3><span class="mais" aria-hidden="true"></span></summary>
+        <p class="corpo">Mande uma mensagem dizendo que quer o Caderno e informe o Gmail (conta Google) que você vai usar no app. É com ele que você vai entrar.</p>
+      </details>
+      <details class="passo" name="passos">
+        <summary><span class="num">02</span><h3>Pague por Pix</h3><span class="mais" aria-hidden="true"></span></summary>
+        <p class="corpo">Compra única de R$ 49,90. Sem mensalidade, sem renovação, sem cobrança escondida.</p>
+      </details>
+      <details class="passo" name="passos">
+        <summary><span class="num">03</span><h3>Receba o app</h3><span class="mais" aria-hidden="true"></span></summary>
+        <p class="corpo">Você recebe o instalador do app (um arquivo APK) e o guia de instalação. O seu Gmail é liberado para entrar.</p>
+      </details>
+      <details class="passo" name="passos">
+        <summary><span class="num">04</span><h3>Instale e entre com o Google</h3><span class="mais" aria-hidden="true"></span></summary>
+        <p class="corpo">Toque no arquivo e instale. Como o app vem direto de mim, e não da Play Store, o Android pede uma permissão na primeira vez. O guia mostra cada toque. Depois, entre uma vez com o Gmail da compra.</p>
+      </details>
+      <details class="passo" name="passos">
+        <summary><span class="num">05</span><h3>Use sem internet</h3><span class="mais" aria-hidden="true"></span></summary>
+        <p class="corpo">Pronto. Daí em diante o Caderno funciona sem internet. O backup automático já vem ligado e, se quiser, você pode guardar uma cópia no seu próprio Google Drive.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- POR DENTRO -->
+<section class="secao" id="por-dentro" aria-labelledby="t-dentro">
+  <div class="envelope">
+    <div class="cabeca">
+      <h2 id="t-dentro"><mark>Por dentro</mark></h2>
+      <p>Os detalhes que fazem diferença no dia a dia de quem estuda e prega.</p>
+    </div>
+    <div class="detalhes">
+      <article class="detalhe"><div class="topo-d"><span class="icone"><svg aria-hidden="true"><use href="#i-olho"/></svg></span><h3>Modo de leitura</h3></div><p>Esconde a barra de edição para ler com calma ou pregar direto do celular.</p></article>
+      <article class="detalhe"><div class="topo-d"><span class="icone"><svg aria-hidden="true"><use href="#i-historico"/></svg></span><h3>Histórico de versões</h3></div><p>Apagou um parágrafo sem querer? Volte a uma versão anterior do texto.</p></article>
+      <article class="detalhe"><div class="topo-d"><span class="icone"><svg aria-hidden="true"><use href="#i-exportar"/></svg></span><h3>Exportar em PDF, Word ou texto</h3></div><p>Salve no celular ou mande direto pelo WhatsApp, por e-mail ou para o Drive.</p></article>
+      <article class="detalhe"><div class="topo-d"><span class="icone"><svg aria-hidden="true"><use href="#i-importar"/></svg></span><h3>Importar o que você já tem</h3></div><p>Traga arquivos Word e de texto como estudos, sermões ou pesquisas que você pode editar.</p></article>
+      <article class="detalhe"><div class="topo-d"><span class="icone"><svg aria-hidden="true"><use href="#i-pdf"/></svg></span><h3>Leitor de PDF</h3></div><p>Lê os seus livros em PDF dentro do app, lembra a página onde parou, destaca trechos e tem página escura.</p></article>
+      <article class="detalhe"><div class="topo-d"><span class="icone"><svg aria-hidden="true"><use href="#i-clipe"/></svg></span><h3>Anexos</h3></div><p>Arquivos, fotos e documentos ligados aos seus textos. O mesmo arquivo pode estar em vários estudos.</p></article>
+      <article class="detalhe"><div class="topo-d"><span class="icone"><svg aria-hidden="true"><use href="#i-backup"/></svg></span><h3>Backup automático</h3></div><p>Todo dia, sem você lembrar. Numa pasta do celular e, se quiser, também no seu Google Drive.</p></article>
+      <article class="detalhe"><div class="topo-d"><span class="icone"><svg aria-hidden="true"><use href="#i-cadeado"/></svg></span><h3>PIN e digital</h3></div><p>Só você abre o seu caderno. E um código de recuperação para o dia em que esquecer o PIN.</p></article>
+      <article class="detalhe"><div class="topo-d"><span class="icone"><svg aria-hidden="true"><use href="#i-ajustes"/></svg></span><h3>Do seu jeito</h3></div><p>Tema claro ou escuro, cor de destaque, letra maior, alto contraste e leitor de tela (TalkBack).</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE NÃO TEM -->
+<section class="secao" id="sem" aria-labelledby="t-sem">
+  <div class="envelope">
+    <div class="cabeca">
+      <h2 id="t-sem"><mark>O que ele não tem</mark></h2>
+      <p>Algumas ausências são de propósito. Elas dizem tanto sobre o Caderno quanto as funções.</p>
+    </div>
+    <div class="sem">
+      <div class="grade">
+        <div class="balao"><h3>Sem inteligência artificial</h3>O que está no caderno é o que você escreveu, estudou e orou. Nenhum texto é gerado por máquina.</div>
+        <div class="balao"><h3>Sem o texto bíblico dentro</h3>O app reconhece "Rm 8:1" e "Jo 3:16" e organiza as referências. O texto fica na Bíblia que você já usa e ama.</div>
+        <div class="balao"><h3>Sem anúncios e sem notificações</h3>Nada pulando na tela enquanto você estuda. O Caderno espera por você, e não o contrário.</div>
+        <div class="balao"><h3>Sem os seus textos na nuvem de alguém</h3>Tudo fica no seu celular. Ninguém mais lê o seu caderno, nem quem vendeu o app.</div>
+      </div>
+      <p class="rodape-sem">"Tudo, porém, seja feito com decência e ordem." — 1 Coríntios 14:40</p>
+    </div>
+  </div>
+</section>
+
+<!-- PREÇO -->
+<section class="secao" id="preco" aria-labelledby="t-preco">
+  <div class="envelope">
+    <div class="cabeca">
+      <h2 id="t-preco"><mark>Preço</mark></h2>
+      <p>Um valor só, pago uma vez. O Caderno é seu, sem mensalidade.</p>
+    </div>
+    <div class="preco">
+      <div class="oferta">
+        <span class="rotulo">Compra única</span>
+        <div class="valor"><small>R$</small><strong>49,90</strong></div>
+        <p class="sub">Sem mensalidade. Sem renovação.</p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Estudos, sermões, anotações rápidas e pesquisas</li>
+          <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Biblioteca teológica e ferramentas bíblicas</li>
+          <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Leitor de PDF, anexos, importar e exportar</li>
+          <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Backup automático e cópia no seu Google Drive</li>
+          <li><svg aria-hidden="true"><use href="#i-ok"/></svg>PIN, digital e código de recuperação</li>
+          <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Guia de instalação e de uso</li>
+        </ul>
+        <a class="botao escuro" href="https://wa.me/5585991930212?text=Ol%C3%A1!%20Quero%20comprar%20o%20Caderno%20Teol%C3%B3gico." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Comprar pelo WhatsApp</a>
+        <p class="vagas">Vagas limitadas: até 100 pessoas.</p>
+      </div>
+      <div class="requisitos">
+        <h3>O que você precisa</h3>
+        <dl>
+          <div><dt>Celular Android 7 ou mais novo</dt><dd>Com processador de 64 bits, como praticamente todos os celulares dos últimos anos.</dd></div>
+          <div><dt>Uns 150 MB livres</dt><dd>Mais o espaço dos seus arquivos e PDFs.</dd></div>
+          <div><dt>Uma conta Google (Gmail)</dt><dd>Para entrar na primeira vez. Depois, não precisa de internet.</dd></div>
+          <div><dt>Pix</dt><dd>Para o pagamento. Sem cartão, sem cadastro em site.</dd></div>
+        </dl>
+        <p class="guia">Ainda não tem para iPhone. Uma versão para computador (Windows) está em preparação.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERGUNTAS -->
+<section class="secao" id="perguntas" aria-labelledby="t-perguntas">
+  <div class="envelope">
+    <div class="cabeca">
+      <h2 id="t-perguntas"><mark>Perguntas</mark></h2>
+      <p>As dúvidas mais comuns de quem está conhecendo o Caderno.</p>
+    </div>
+    <div class="perguntas">
+      <details class="pergunta"><summary>Preciso de internet para usar?</summary><p>Só para entrar na primeira vez, com o Gmail da compra. Depois, o Caderno funciona sem internet. Quando há internet, ele confere de vez em quando se o acesso continua liberado e faz a cópia no Google Drive, se você ligou.</p></details>
+      <details class="pergunta"><summary>Onde ficam os meus textos? Alguém mais vê?</summary><p>No seu celular. Eles não vão para nenhum servidor. Fora do celular ficam só os dados para liberar o acesso (o e-mail e o nome de quem comprou). Ninguém mais lê o seu caderno. Os detalhes estão na <a href="privacidade.html">Política de Privacidade</a>.</p></details>
+      <details class="pergunta"><summary>Por que o app não está na Play Store?</summary><p>O Caderno é vendido direto, de mim para você. Você recebe o arquivo de instalação e um guia com cada passo. Como ele não vem da loja, o Android pede uma permissão na primeira instalação. É normal.</p></details>
+      <details class="pergunta"><summary>O app traz a Bíblia?</summary><p>Não traz o texto bíblico completo. Ele reconhece as referências que você escreve ("Rm 8:1", "Jo 3:16"), organiza tudo livro por livro e mostra onde você usou cada passagem. O texto você lê na Bíblia da sua preferência.</p></details>
+      <details class="pergunta"><summary>E se eu trocar de celular?</summary><p>Faça um backup no celular antigo e restaure no novo. Tudo volta: textos, biblioteca, arquivos, áudios e fotos. Com o Google Drive ligado, fica ainda mais fácil.</p></details>
+      <details class="pergunta"><summary>E se eu esquecer o PIN?</summary><p>Você entra com a digital ou com o código de recuperação que o app mostra quando você cria o PIN. Por isso é importante anotar esse código num lugar seguro.</p></details>
+      <details class="pergunta"><summary>Funciona no iPhone ou no computador?</summary><p>Por enquanto, só em celulares Android. Uma versão para computador (Windows) está em preparação.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="secao" id="contato" aria-labelledby="t-contato">
+  <div class="envelope">
+    <div class="cabeca">
+      <h2 id="t-contato"><mark>Fale comigo</mark></h2>
+      <p>Quer comprar ou ainda tem uma dúvida? Escreva aqui e a mensagem abre pronta no seu WhatsApp.</p>
+    </div>
+    <div class="contato">
+      <form id="form-contato">
+        <fieldset class="opcoes">
+          <legend>Assunto</legend>
+          <label><input type="radio" name="assunto" value="comprar" checked>Quero comprar</label>
+          <label><input type="radio" name="assunto" value="duvida">Tenho uma dúvida</label>
+        </fieldset>
+        <label class="campo">Seu nome<input type="text" name="nome" autocomplete="name" placeholder="Como posso te chamar?"></label>
+        <label class="campo">Mensagem<textarea name="mensagem" placeholder="Escreva aqui (opcional)"></textarea></label>
+        <button class="botao escuro" type="submit"><svg aria-hidden="true"><use href="#i-zap"/></svg>Enviar pelo WhatsApp</button>
+      </form>
+      <div class="canais">
+        <a href="https://wa.me/5585991930212" target="_blank" rel="noopener"><span class="ic"><svg aria-hidden="true"><use href="#i-zap"/></svg></span>(85) 99193-0212</a>
+        <a href="mailto:cleandrobrito@gmail.com"><span class="ic"><svg aria-hidden="true"><use href="#i-email"/></svg></span>cleandrobrito@gmail.com</a>
+        <p>Atendimento por Cleandro Brito, criador do Caderno Teológico.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="envelope">
+    <div class="linha1">
+      <a class="logo" href="#conteudo"><img src="icone.png" alt="">Caderno Teológico</a>
+      <nav aria-label="Rodapé">
+        <a href="#funcoes">Funções</a>
+        <a href="#para-quem">Para quem é</a>
+        <a href="#como-comprar">Como comprar</a>
+        <a href="#preco">Preço</a>
+        <a href="#perguntas">Perguntas</a>
+      </nav>
+    </div>
+    <div class="linha2">
+      <address>
+        <mark>Contato</mark>
+        <span>WhatsApp: <a href="https://wa.me/5585991930212">(85) 99193-0212</a></span>
+        <span>E-mail: <a href="mailto:cleandrobrito@gmail.com">cleandrobrito@gmail.com</a></span>
+      </address>
+      <div class="cta-rodape">
+        <p>Seus estudos merecem um lugar só deles.</p>
+        <a class="botao marca" href="#preco">Quero o meu</a>
+      </div>
+    </div>
+    <div class="linha3">
+      <span>© 2026 Caderno Teológico · Cleandro Brito</span>
+      <a href="privacidade.html">Política de Privacidade</a>
+      <a href="termos.html">Termos de Uso</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Topo ganha uma linha embaixo quando a página rola.
+  const topo = document.getElementById("topo");
+  const marcar = () => topo.classList.toggle("rolou", window.scrollY > 8);
+  addEventListener("scroll", marcar, { passive: true }); marcar();
+
+  // O formulário não envia para servidor nenhum: monta a mensagem e abre o WhatsApp.
+  document.getElementById("form-contato").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const nome = String(f.get("nome") || "").trim();
+    const msg = String(f.get("mensagem") || "").trim();
+    const linhas = [
+      "Olá!" + (nome ? " Aqui é " + nome + "." : ""),
+      f.get("assunto") === "comprar" ? "Quero comprar o Caderno Teológico." : "Tenho uma dúvida sobre o Caderno Teológico.",
+    ];
+    if (msg) linhas.push(msg);
+    window.open("https://wa.me/5585991930212?text=" + encodeURIComponent(linhas.join("\n")), "_blank", "noopener");
+  });
+</script>
+</body>
+</html>
